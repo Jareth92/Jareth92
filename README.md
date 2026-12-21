@@ -84,13 +84,16 @@ languages:
 
 </div>
 
+
 ## 🤝 Let's Connect
 
 I'm open to internships, research opportunities, open-source collaboration and engineering challenges.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Jareth92-181717?style=for-the-badge&logo=github)](https://github.com/Jareth92)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jareth-alonso-valdes-hern%C3%A1ndez-676030309/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/j_areth/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jareth92)
 
 **Build. Secure. Learn. Repeat.**
 
