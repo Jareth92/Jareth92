@@ -1,102 +1,133 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=220&section=header&text=Jareth%20Valdes&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineering%20Student&descAlignY=55"/>
+<img width="100%" alt="Jareth Valdes — Computer Engineering Student" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=200&section=header&text=Jareth%20Valdes&fontSize=46&fontColor=FFFFFF&fontAlignY=35&desc=Computer%20Engineering%20Student&descAlignY=58"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Software+Engineering;Cloud+Computing+%26+Cybersecurity;Artificial+Intelligence;Build.+Secure.+Learn.+Repeat." />
+**Software Engineering · Cloud Computing · Cybersecurity · AI**
 
-![Location](https://img.shields.io/badge/Mexico-0D1117?style=for-the-badge)
-![Status](https://img.shields.io/badge/Open_to_Internships-0891B2?style=for-the-badge)
-![Profile Views](https://komarev.com/ghpvc/?username=Jareth92&color=0891b2&style=for-the-badge)
+![Mexico](https://img.shields.io/badge/Mexico-0D1117?style=flat-square)
+![Open to internships](https://img.shields.io/badge/Open%20to%20Internships-0891B2?style=flat-square)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jareth-alonso-valdes-hern%C3%A1ndez-676030309/)
 
 </div>
 
 ## 👨‍💻 About me
 
-I'm Jareth, a Computer Engineering student at Universidad Autónoma Metropolitana (UAM), Mexico.
+I'm a Computer Engineering student at **Universidad Autónoma Metropolitana (UAM), Mexico**, passionate about building reliable, secure and scalable software.
 
-I'm interested in building reliable, secure and scalable software at the intersection of cloud computing, cybersecurity and artificial intelligence.
+My interests include full-stack development, backend engineering, cloud computing, cybersecurity and applied artificial intelligence.
 
-- 🎓 Computer Engineering undergraduate.
-- ☁️ Exploring AWS and cloud-native architectures.
-- 🔐 Interested in Cloud Security, DevSecOps and AI Security.
-- 🧠 Passionate about algorithms and problem-solving.
-- 🌎 Open to international internship opportunities.
+I enjoy building practical projects, learning new technologies, solving engineering problems and collaborating across different disciplines.
 
-## ⚡ Technology Stack
+I'm open to international internship opportunities, including Japan.
 
-### Programming Languages
+## 🚀 Featured projects
 
-![Languages](https://skillicons.dev/icons?i=python,cpp,c,java,js,ts)
+### [DepGuard Sentinel](https://github.com/Jareth92/depguard-sentinel-agentcore)
 
-### Cloud, Infrastructure & Security
+**Security engineering prototype · AWS Bedrock AgentCore · Python**
 
-![Infrastructure](https://skillicons.dev/icons?i=aws,docker,terraform,linux,bash,githubactions)
+A read-only dependency-manifest analysis prototype designed to explore AI agent security, restricted tool access, and untrusted input handling.
 
-### Software Development & AI
+- **125 passing automated tests** and **40/40 documented security checks** in the November 21, 2026 evidence snapshot.
+- Explicit tool allowlisting, input validation, and documented security boundaries.
+- Built for the AWS *Agents, Your Rules* hackathon.
 
-![Development](https://skillicons.dev/icons?i=fastapi,spring,react,pytorch,sqlite,git)
+*Prototype for security evaluation, not a production vulnerability scanner.*
 
-## 🚀 Featured Projects
+### [Audio Rescue](https://github.com/Jareth92/audio-rescue)
 
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| [DepGuard Sentinel](https://github.com/Jareth92/depguard-sentinel-agentcore) | AI-powered dependency security agent with prompt injection defenses and security validation. | AWS Bedrock AgentCore, Python |
-| Audio Rescue | Audio recovery, fingerprinting and library organization toolkit. | Python, SQLite, Chromaprint |
+**Data recovery and organization toolkit · Python · SQLite · Chromaprint · FFmpeg**
 
-## 🏆 Hackathons & Challenges
+An evidence-driven toolkit developed from a real USB data-recovery case to inspect and organize fragmented music collections safely.
 
-- **AWS — Agents, Your Rules:** Secure AI agent development.
-- **AWS — Let the Agent Review You:** AWS Well-Architected Security Pillar assessment.
-- **ICPC Huawei Online Challenge:** Algorithm optimization and multi-agent collaboration routing.
+- **3,493 MP3 files inventoried** with successful SHA-256 hashing.
+- **185 verified file organization moves** with explicit planning and rollback support.
+- **202 passing tests** in v1.0.1 on Windows; CI validated on Windows and Ubuntu.
 
-## 📚 Currently Exploring
+[Explore the source, architecture and case study](https://github.com/Jareth92/audio-rescue).
 
-```yaml
-cloud:
-  - AWS Security
-  - Infrastructure as Code
 
-security:
-  - DevSecOps
-  - Threat Detection
-  - AI Agent Security
+## 🛠️ Currently building
 
-engineering:
-  - Data Structures and Algorithms
-  - System Design
-  - Backend Development
+### SyncBridge
+*Full-stack application — Work in progress*
 
-languages:
-  - English
-  - Japanese
-```
+Developing a full-stack application as part of the AWS Amplify hackathon, exploring:
 
-## 📊 GitHub Analytics
+- React, TypeScript and Vite.
+- PostgreSQL and database constraints.
+- AWS Amplify and cloud-native architecture.
+- FastAPI and local LLM integration.
+- Authentication, secure design and automated testing.
+
+### Secure Infrastructure Lab
+*Hands-on infrastructure and security laboratory*
+
+Building a virtualized laboratory to practice:
+
+- Linux system administration.
+- Networking and network isolation.
+- VirtualBox and virtual machines.
+- Service configuration and system hardening.
+- Infrastructure documentation.
+
+### Figma MCP Lab
+*AI-assisted design and development experimentation*
+
+Exploring the integration of Figma, MCP and AI coding agents to improve design-to-code workflows, frontend prototyping and developer productivity.
+
+## ⚡ Technology stack
+
+| Area | Technologies and tools |
+| :--- | :--- |
+| Programming | Python, C++, C, Java, JavaScript, TypeScript |
+| Backend & data | FastAPI, SQL, SQLite |
+| Cloud & infrastructure | AWS, Docker, Terraform, Linux, Bash, GitHub Actions |
+| Frontend & AI | React, PyTorch |
+| Development practices | Git, automated testing, documentation, CI/CD |
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Jareth92&show_icons=true&theme=github_dark&hide_border=true&title_color=22D3EE&icon_color=22D3EE"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jareth92&layout=compact&theme=github_dark&hide_border=true&title_color=22D3EE"/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jareth92&theme=github-compact&hide_border=true&color=22D3EE&line=0891B2&point=FFFFFF"/>
+<img alt="Technology stack" src="https://skillicons.dev/icons?i=python,cpp,java,ts,aws,docker,terraform,linux,git,githubactions"/>
 
 </div>
 
+## 🌐 Languages
 
-## 🤝 Let's Connect
+| Language | Proficiency |
+| :--- | :--- |
+| Spanish | Native |
+| English | Intermediate — actively improving |
+| Japanese | Beginner — preparing for JLPT N5 |
 
-I'm open to internships, research opportunities, open-source collaboration and engineering challenges.
+## 📚 Currently learning
+
+- Cloud security, infrastructure as code, and DevSecOps.
+- Backend engineering, system design, and distributed systems fundamentals.
+- AI agent security, secure software design, and testing.
+- Data structures, algorithms, and competitive programming.
+
+## 🏆 Hackathons & challenges
+
+| Event | Focus |
+| :--- | :--- |
+| AWS — Agents, Your Rules | Secure AI agent development |
+| AWS — Let the Agent Review You | AWS Well-Architected Security Pillar assessment |
+| ICPC Huawei Online Challenge | Algorithmic optimization and multi-agent scheduling |
+| AWS — Amplify Your Ideas (ongoing) | Full-stack application development |
+
+## 🤝 Let's connect
+
+I'm interested in internships, open-source collaboration, and practical engineering challenges.
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jareth-alonso-valdes-hern%C3%A1ndez-676030309/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/j_areth/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jareth92)
 
 **Build. Secure. Learn. Repeat.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=100&section=footer"/>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=90&section=footer"/>
 
 </div>
