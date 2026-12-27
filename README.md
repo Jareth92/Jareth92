@@ -71,6 +71,27 @@ An independent cybersecurity research project conducted in an isolated Ubuntu la
 
 [Explore the research, architecture, and experimental evidence](https://github.com/Jareth92/moshi-security-lab).
 
+### 🖥️ [InfraSec Lab Portfolio](https://jareth92.github.io/infrastructure-security-labs/)
+
+**Network Engineering · Linux Infrastructure · Defensive Security**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Routing](https://img.shields.io/badge/OSPF%20%26%20BGP-0891B2?style=flat-square)
+![Labs](https://img.shields.io/badge/Labs-2%20Completed-brightgreen?style=flat-square)
+
+An extensible, evidence-driven portfolio of isolated networking, infrastructure resilience, and defensive security experiments.
+
+- **Secure Infrastructure Lab:** 7/7 completed phases covering Linux, virtual networking, SSH, Wireshark, firewall rules, least privilege, and audit logs.
+- **Routing & Resilience Lab:** 35 documented activities across five Linux network namespaces, featuring static routing, OSPF, eBGP, controlled link failures, and reboot recovery.
+- **12/12 artifact hash matches** verified against the recorded manifest in Linux and Windows in the routing lab.
+- Published a GitHub Pages portfolio with conceptual topology diagrams, reported results, limitations, and sanitized case studies.
+
+**Technologies:** Linux, VirtualBox, OpenSSH, Wireshark, UFW, FRRouting, OSPF, BGP, Python, SHA-256.
+
+[Explore the interactive portfolio](https://jareth92.github.io/infrastructure-security-labs/) · [Technical documentation](https://github.com/Jareth92/infrastructure-security-labs).
+
+*Controlled personal lab experiments; public summaries are not an independent audit of raw evidence.*
+
 ### 🎵 [Audio Rescue](https://github.com/Jareth92/audio-rescue)
 
 **Data Recovery & Software Engineering · Python · SQLite · Chromaprint · FFmpeg**
@@ -115,19 +136,6 @@ Exploring the integration of locally hosted language models through a Python-bas
 - Model resource consumption and context management.
 - AI coding agent integration and evaluation.
 
-### 🖥️ Secure Infrastructure Lab
-
-*Hands-on infrastructure and security laboratory*
-
-Building a virtualized environment to practice:
-
-- Linux system administration and hardening.
-- Network isolation and virtual networking.
-- SSH key-based authentication.
-- Network traffic inspection with Wireshark.
-- Firewall configuration and least privilege.
-- Security logging and infrastructure documentation.
-
 ### 🎨 Figma MCP Lab
 
 *AI-assisted design and development experimentation*
@@ -142,7 +150,8 @@ Exploring the integration of Figma, MCP, and AI coding agents to improve design-
 | Backend & APIs | FastAPI, REST APIs |
 | Databases | SQL, SQLite, PostgreSQL |
 | Cloud & Infrastructure | AWS, Docker, Terraform, Linux, VirtualBox |
-| Cybersecurity | AppArmor, Bubblewrap, OpenSSH, Wireshark, tcpdump |
+| Networking & Routing | TCP/IP, Linux Network Namespaces, FRRouting, OSPF, BGP, VLANs |
+| Cybersecurity | AppArmor, Bubblewrap, OpenSSH, Wireshark, tcpdump, UFW |
 | Security Methodologies | STRIDE, Least Privilege, Evidence Integrity, Threat Modeling |
 | AI & Agent Technologies | AWS Bedrock AgentCore, Ollama, PyTorch, MCP |
 | Frontend | React, TypeScript, Vite |
@@ -164,6 +173,12 @@ Exploring the integration of Figma, MCP, and AI coding agents to improve design-
 | DevSecOps | Automated testing, dependency security, and secure development |
 | Network Security | Network isolation, encrypted communication, and traffic analysis |
 | Digital Forensics Fundamentals | Evidence preservation, hashing, and integrity verification |
+
+## 🎓 Certification preparation
+
+| Certification | Status |
+| :--- | :--- |
+| [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/) | In preparation — not yet certified |
 
 ## 📚 Currently learning
 
