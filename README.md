@@ -206,6 +206,16 @@ Exploring the integration of Figma, MCP, and AI coding agents to improve design-
 | English | Intermediate — actively improving |
 | Japanese | Beginner — preparing for JLPT N5 |
 
+## 🎧 Currently Listening
+
+<div align="center">
+
+  <a href="https://open.spotify.com/user/3122tiy66pp6i22dilj5asjwf3vy">
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=3122tiy66pp6i22dilj5asjwf3vy&count=3&unique=1&now_playing=1&progress=1&profile=off&time=0&width=520&bg_color=0D1117&accent_color=22D3EE" alt="Spotify Recently Played" />
+  </a>
+
+</div>
+
 ## 🤝 Let's connect
 
 I'm interested in internship opportunities, open-source collaboration, defensive security research, and practical engineering challenges.
