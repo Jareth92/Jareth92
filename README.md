@@ -68,6 +68,37 @@ Selected changes to my own projects as of December 31, 2026.
 - **AWS** · I built DepGuard for *Agents, Your Rules* and assessed it against the AWS Well-Architected Security Pillar for *Let the Agent Review You*. I'm developing SyncBridge for *Amplify Your Ideas*.
 - **ICPC Huawei Online Challenge** · I worked on algorithms for multi-agent scheduling.
 
+## Competitive programming
+
+<div align="center">
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-jareth92-F5B8D0?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=0D1117)](https://leetcode.com/u/jareth92/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Jaretho-F5B8D0?style=flat-square&logo=codeforces&labelColor=0D1117)](https://codeforces.com/profile/Jaretho)
+[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-F5B8D0?style=flat-square&logo=hackerrank&logoColor=00EA64&labelColor=0D1117)](https://www.hackerrank.com/profile/jarethalonsoval1)
+
+<a href="https://leetcode.com/u/jareth92/">
+  <img width="480" src="https://leetcard.jacoblin.cool/jareth92?theme=dark&font=Fira%20Code" alt="LeetCode statistics" />
+</a>
+
+</div>
+
+## GitHub activity
+
+<div align="center">
+
+<img width="100%" src="./assets/github-stats.svg" alt="Jareth92 Developer Analytics" />
+
+</div>
+
+<div align="center">
+
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Jareth92&hide_border=true&background=0D1117&ring=F5B8D0&fire=B76E91&currStreakLabel=F5B8D0&sideLabels=E6EDF3&dates=9CA3AF&currStreakNum=E6EDF3&sideNums=E6EDF3" alt="GitHub streak" />
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jareth92&bg_color=0D1117&color=F5B8D0&line=B76E91&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity" />
+
+</div>
+
 ## Developer environment
 
 I use PowerShell on Windows and Bash on Ubuntu, run isolated labs in VirtualBox, and keep experiment notes in Obsidian.
@@ -86,13 +117,20 @@ I use PowerShell on Windows and Bash on Ubuntu, run isolated labs in VirtualBox,
 - **Languages** · Native Spanish, intermediate English, beginner Japanese
 - **Exam preparation** · [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/) and JLPT N5
 
-## Recently played on Spotify
+## Coding soundtrack
 
 <div align="center">
 
 <a href="https://open.spotify.com/user/3122tiy66pp6i22dilj5asjwf3vy">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=3122tiy66pp6i22dilj5asjwf3vy&amp;count=3&amp;unique=1&amp;now_playing=1&amp;progress=1&amp;profile=off&amp;time=0&amp;width=520&amp;bg_color=0D1117&amp;accent_color=F5B8D0" alt="My three most recently played tracks on Spotify" />
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=3122tiy66pp6i22dilj5asjwf3vy&amp;count=5&amp;unique=1&amp;now_playing=1&amp;progress=1&amp;profile=off&amp;time=0&amp;width=520&amp;bg_color=0D1117&amp;accent_color=F5B8D0" alt="My five most recently played tracks on Spotify" />
 </a>
+
+</div>
+
+<div align="center">
+
+[![Spotify](https://img.shields.io/badge/Spotify-Listening-F5B8D0?style=flat-square&logo=spotify&logoColor=1DB954&labelColor=0D1117)](https://open.spotify.com/user/3122tiy66pp6i22dilj5asjwf3vy)
+[![Last.fm](https://img.shields.io/badge/Last.fm-LowySlow-F5B8D0?style=flat-square&logo=lastdotfm&logoColor=D51007&labelColor=0D1117)](https://www.last.fm/es/user/LowySlow)
 
 </div>
 
