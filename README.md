@@ -44,6 +44,13 @@ Selected changes to my own projects as of December 31, 2026.
 
 ## Technology stack
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,cpp,c,rust,java,js,ts,react,fastapi,pytorch,postgres,sqlite,aws,docker,terraform,linux,bash,powershell,git,githubactions&amp;perline=10&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=python,cpp,c,rust,java,js,ts,react,fastapi,pytorch,postgres,sqlite,aws,docker,terraform,linux,bash,powershell,git,githubactions&amp;perline=10&amp;theme=light" alt="Python, C++, C, Rust, Java, JavaScript, TypeScript, React, FastAPI, PyTorch, PostgreSQL, SQLite, AWS, Docker, Terraform, Linux, Bash, PowerShell, Git and GitHub Actions" />
+  </picture>
+</p>
+
 | Area | Tools I use |
 | --- | --- |
 | Software and data | Python, TypeScript, Rust, C++, React, FastAPI, PostgreSQL, SQLite |
