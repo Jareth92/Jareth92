@@ -76,6 +76,9 @@ Selected changes to my own projects as of December 31, 2026.
 [![Codeforces](https://img.shields.io/badge/Codeforces-Jaretho-F5B8D0?style=flat-square&logo=codeforces&labelColor=0D1117)](https://codeforces.com/profile/Jaretho)
 [![HackerRank](https://img.shields.io/badge/HackerRank-Profile-F5B8D0?style=flat-square&logo=hackerrank&logoColor=00EA64&labelColor=0D1117)](https://www.hackerrank.com/profile/jarethalonsoval1)
 
+<a href="https://omegaup.com/profile/Jaretho/">
+  <img width="100%" src="./assets/omegaup-stats.svg" alt="omegaUp competitive programming statistics" />
+</a>
 <a href="https://leetcode.com/u/jareth92/">
   <img width="480" src="https://leetcard.jacoblin.cool/jareth92?theme=dark&font=Fira%20Code" alt="LeetCode statistics" />
 </a>

@@ -32,27 +32,53 @@ jobs:
       - name: Run unit tests
         run: python -B -m unittest discover -s tests -v
 
-      - name: Generate dashboard
+      - name: Generate GitHub dashboard
+        id: github_stats
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python -B scripts/generate_dashboard.py
-
-      - name: Validate generated SVG
         run: |
+          python -B scripts/generate_dashboard.py
           python -c "import xml.etree.ElementTree as ET; ET.parse('assets/github-stats.svg')"
 
-      - name: Commit updated dashboard
+      - name: Generate omegaUp dashboard
+        id: omega_stats
+        continue-on-error: true
+        run: |
+          python -B scripts/generate_omegaup.py
+          python -c "import xml.etree.ElementTree as ET; ET.parse('assets/omegaup-stats.svg')"
+
+      - name: Restore failed dashboards
+        env:
+          GITHUB_RESULT: ${{ steps.github_stats.outcome }}
+          OMEGA_RESULT: ${{ steps.omega_stats.outcome }}
+        run: |
+          if [ "$GITHUB_RESULT" != "success" ]; then
+            git restore -- assets/github-stats.svg
+            echo "::warning::GitHub dashboard refresh failed."
+          fi
+
+          if [ "$OMEGA_RESULT" != "success" ]; then
+            git restore -- assets/omegaup-stats.svg
+            echo "::warning::omegaUp dashboard refresh failed."
+          fi
+
+          if [ "$GITHUB_RESULT" != "success" ] && [ "$OMEGA_RESULT" != "success" ]; then
+            exit 1
+          fi
+
+      - name: Commit updated dashboards
         if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add assets/github-stats.svg
+          git add assets/github-stats.svg assets/omegaup-stats.svg
 
           if git diff --cached --quiet; then
-            echo "Dashboard unchanged."
+            echo "Dashboards unchanged."
             exit 0
           fi
 
-          git commit -m "chore: refresh developer dashboard"
+          git commit -m "chore: refresh developer dashboards"
           git push origin HEAD:main
