@@ -103,14 +103,6 @@ Selected changes to my own projects as of December 31, 2026.
 
 I use PowerShell on Windows and Bash on Ubuntu, run isolated labs in VirtualBox, and keep experiment notes in Obsidian.
 
-## 2027 technical roadmap
-
-- Prepare for **HACKMEX 2027** with log analysis and incident response exercises.
-- Study distributed systems by testing conflicting offline updates in SyncBridge.
-- Automate network lab setup and check OSPF and BGP recovery after link failures.
-- Submit a bug fix with a regression test to an external open-source project.
-- Prepare for the AWS Cloud Practitioner exam and apply for international engineering internships.
-
 ## Education and languages
 
 - **Computer Engineering** · UAM Azcapotzalco · Expected graduation in 2028
